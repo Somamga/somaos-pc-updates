@@ -1,4 +1,4 @@
 {
-  "release": "{\"version\": \"0.22.1\", \"file\": \"SomaOS-PC-0.22.1-mac-update.tar\", \"size\": 6901760, \"sha256\": \"32eb1ef78c728c3d106429e1ecaedc121bddf306f31385436c90a6e3b6ab975d\", \"notes\": {\"ja\": [\"MacBook Pro（13インチ、2020）に、macOSを残したまま入れられるようになりました。\"], \"en\": [\"You can install SomaOS PC on a 13-inch MacBook Pro (2020) and keep macOS.\"]}}\n",
-  "signature": "d/80+AZb626h7tCWd+bPuNlH6/QeWXvlO5YAWWA3GsX2w8zfMxq67njHqYxIPAOYdha8zWjwC2nZYcjNQ6cuCQ=="
+  "release": "{\"version\": \"0.22.1\", \"file\": \"SomaOS-PC-0.22.1-mac-update.tar.enc\", \"size\": 6901776, \"sha256\": \"2e229c4aec84ca0a6769b090125847df01e34879be11b54be79135f2bd32b29f\", \"notes\": {\"ja\": [\"MacBook Pro（13インチ、2020）に、macOSを残したまま入れられるようになりました。\"], \"en\": [\"You can install SomaOS PC on a 13-inch MacBook Pro (2020) and keep macOS.\"]}}\n",
+  "signature": "pYvLH5tH2Hvc6bdAsRPlmi+PFRoRtGstRTVrmAZNQXvqD4muQtZYyGeJNxAS8B0kO1Gh0J07RJUJYK0jKWP+Bg=="
 }
