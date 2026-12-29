@@ -1,4 +1,4 @@
 {
-  "release": "{\"version\": \"0.22.1\", \"file\": \"SomaOS-PC-0.22.1-mac-update.tar.enc\", \"size\": 6901776, \"sha256\": \"2e229c4aec84ca0a6769b090125847df01e34879be11b54be79135f2bd32b29f\", \"notes\": {\"ja\": [\"MacBook Pro（13インチ、2020）に、macOSを残したまま入れられるようになりました。\"], \"en\": [\"You can install SomaOS PC on a 13-inch MacBook Pro (2020) and keep macOS.\"]}}\n",
-  "signature": "pYvLH5tH2Hvc6bdAsRPlmi+PFRoRtGstRTVrmAZNQXvqD4muQtZYyGeJNxAS8B0kO1Gh0J07RJUJYK0jKWP+Bg=="
+  "release": "{\"version\": \"0.23.0\", \"file\": \"SomaOS-PC-0.23.0-mac-update.tar.enc\", \"size\": 6942736, \"sha256\": \"2f12b74dbffbb78c55348a4f950b927c48ae3b4ec5148d344cc5975ec484be49\", \"notes\": {\"ja\": [\"新しいアプリ「進数変換」。2・8・10・16進のどれかに数を打つと、ほかの3つに変わります。\"], \"en\": [\"New app: Base Converter. Type a number in base 2, 8, 10, or 16 to see it in the other three.\"]}}\n",
+  "signature": "DKNFZEh8K1pkG181mXyycPeLbehlRFWESwJGTq+PinJZyWO4QTOAphn3x0twEBYr49P1f7QHMJceurljH9VxCQ=="
 }
